@@ -69,22 +69,18 @@ export function home() {
   const destaques = obras.filter((o) => o.destaque).slice(0, 3);
   const body = `
     <section class="hero" aria-labelledby="hero-title">
-      <figure class="hero__media">
-        ${pic("assets/img/cabecalho-ferramentas", { alt: "Rolo de pintura, bandeja, trinchas, latas de tinta, nível, trena e capacete sobre lona de proteção", sizes: "100vw", eager: true })}
-      </figure>
-      <div class="hero__band">
-        <h1 class="hero__name" id="hero-title">${site.name}<span class="sr-only">: gestão de obras, coordenação e pintura em São Paulo</span></h1>
-        <div class="hero__row">
-          <p class="hero__claim">${site.tagline}</p>
-          <div class="hero__aside">
-            <p>Reformas residenciais e comerciais de alto padrão em São Paulo: gestão e coordenação de obras, consultoria técnica e pintura, do planejamento à entrega.</p>
-            <div class="hero__ctas">
-              <a class="btn btn--gold" href="/orcamento/">Solicitar orçamento</a>
-              <a class="btn btn--line" href="/servicos/">Conheça os serviços</a>
-            </div>
-          </div>
+      <div class="hero__text">
+        <h1 class="hero__name" id="hero-title"><span>Andrade</span> <span>Renova</span><span class="sr-only">: gestão de obras, coordenação e pintura em São Paulo</span></h1>
+        <p class="hero__claim">${site.tagline}</p>
+        <p class="hero__lead">Reformas residenciais e comerciais de alto padrão em São Paulo: gestão e coordenação de obras, consultoria técnica e pintura, do planejamento à entrega.</p>
+        <div class="hero__ctas">
+          <a class="btn btn--gold" href="/orcamento/">Solicitar orçamento</a>
+          <a class="btn btn--line" href="/servicos/">Conheça os serviços</a>
         </div>
       </div>
+      <figure class="hero__media">
+        ${pic("assets/img/cabecalho-ferramentas", { alt: "Rolo de pintura, bandeja, trinchas, latas de tinta, nível, trena e capacete sobre lona de proteção", sizes: "(min-width: 901px) 52vw, 100vw", eager: true })}
+      </figure>
     </section>
 
     <section class="section intro" aria-labelledby="intro-title">
@@ -172,7 +168,7 @@ export function home() {
       title: "Andrade Renova | Gestão de obras, coordenação e pintura em São Paulo",
       description: "Reformas residenciais e comerciais de alto padrão em São Paulo: gestão e coordenação de obras, encarregada de obra, consultoria técnica e pintura. Orçamento gratuito.",
       path: "/",
-      preload: `<link rel="preload" as="image" href="/assets/img/cabecalho-ferramentas-1600.webp" imagesrcset="/assets/img/cabecalho-ferramentas-800.webp 800w, /assets/img/cabecalho-ferramentas-1024.webp 1024w, /assets/img/cabecalho-ferramentas-1600.webp 1600w" imagesizes="100vw">`,
+      preload: `<link rel="preload" as="image" href="/assets/img/cabecalho-ferramentas-1600.webp" imagesrcset="/assets/img/cabecalho-ferramentas-800.webp 800w, /assets/img/cabecalho-ferramentas-1024.webp 1024w, /assets/img/cabecalho-ferramentas-1600.webp 1600w" imagesizes="(min-width: 901px) 52vw, 100vw">`,
     },
     body,
   });

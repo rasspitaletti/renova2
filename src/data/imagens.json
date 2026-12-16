@@ -87,158 +87,176 @@
  },
  "assets/img/obras/envernizacao-portao-1": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/envernizacao-portao-2": {
   "widths": [
-   540
+   720,
+   1080
   ],
-  "ratio": 1.7763
+  "ratio": 1.7734
  },
  "assets/img/obras/envernizacao-portao-3": {
   "widths": [
-   540
+   720,
+   1080
   ],
-  "ratio": 1.7763
+  "ratio": 1.7734
  },
  "assets/img/obras/espaco-comercial-1": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.9359
  },
  "assets/img/obras/espaco-comercial-2": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.7031
  },
  "assets/img/obras/espaco-comercial-3": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.7087
  },
  "assets/img/obras/espaco-comercial-4": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.7087
  },
  "assets/img/obras/fachada-muro-1": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5521
  },
  "assets/img/obras/fachada-muro-2": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5521
  },
  "assets/img/obras/fachada-muro-3": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5521
  },
  "assets/img/obras/marcenaria-adega-1": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/marcenaria-adega-2": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/marcenaria-adega-3": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/marcenaria-adega-4": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/molduras-1": {
   "widths": [
-   540,
+   720,
    1080
   ],
   "ratio": 0.5634
  },
  "assets/img/obras/molduras-2": {
   "widths": [
-   540,
+   720,
    1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/molduras-3": {
   "widths": [
-   540,
+   720,
    1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/molduras-4": {
   "widths": [
-   540,
+   720,
    1080
   ],
-  "ratio": 0.7826
+  "ratio": 0.8
  },
  "assets/img/obras/molduras-5": {
   "widths": [
-   540,
+   720,
    1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/molduras-6": {
   "widths": [
-   540,
+   720,
    1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/molduras-7": {
   "widths": [
-   540,
+   720,
    1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/pintura-residencial-1": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/pintura-residencial-2": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/pintura-residencial-3": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
  "assets/img/obras/pintura-residencial-4": {
   "widths": [
-   540
+   720,
+   1080
   ],
   "ratio": 0.5625
  },
@@ -280,7 +298,7 @@
  },
  "assets/video/apartamento-molduras": {
   "widths": [
-   540
+   720
   ],
   "ratio": 0.5625,
   "single": true
