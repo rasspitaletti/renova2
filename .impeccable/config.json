@@ -1,0 +1,53 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T14:26:16.809Z",
+        "reason": "Claude: full-bleed coloured sections get 80-168px padding-block from .section/.svc in assets/css/styles.css; static detector does not resolve stylesheet padding (checked in browser screenshots)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "sobre/index.html"
+        ],
+        "createdAt": "2026-12-16T14:26:19.463Z",
+        "reason": "Claude: full-bleed coloured sections get 80-168px padding-block from .section/.svc in assets/css/styles.css; static detector does not resolve stylesheet padding (checked in browser screenshots)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "servicos/index.html"
+        ],
+        "createdAt": "2026-12-16T14:26:20.755Z",
+        "reason": "Claude: full-bleed coloured sections get 80-168px padding-block from .section/.svc in assets/css/styles.css; static detector does not resolve stylesheet padding (checked in browser screenshots)"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "portfolio/index.html"
+        ],
+        "createdAt": "2026-12-16T14:26:21.781Z",
+        "reason": "Claude: full-bleed coloured sections get 80-168px padding-block from .section/.svc in assets/css/styles.css; static detector does not resolve stylesheet padding (checked in browser screenshots)"
+      },
+      {
+        "rule": "oversized-h1",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T14:26:22.695Z",
+        "reason": "Claude: h1 is the full-width ANDRADE RENOVA wordmark band kept from the existing brand header; JS fits it to the container (~133px at 1440)"
+      }
+    ]
+  }
+}

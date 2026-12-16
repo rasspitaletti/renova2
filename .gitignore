@@ -1,0 +1,10 @@
+.taste-skill/
+.env.local
+.env*.local
+.dev-emails/
+.vercel/
+node_modules/
+
+# Prints de conversas do cliente e vídeos originais grandes ficam só na máquina
+materiais/referencias-cliente/
+materiais/instagram/molduras/*.mp4

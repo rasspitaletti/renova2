@@ -1,0 +1,11 @@
+{
+  "name": "andrade-renova-site",
+  "private": true,
+  "type": "module",
+  "description": "Site institucional da Andrade Renova (HTML estático gerado por scripts/build.mjs + funções da Vercel em /api).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/build.mjs && node scripts/dev.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

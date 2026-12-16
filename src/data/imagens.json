@@ -1,0 +1,323 @@
+{
+ "assets/img/banheiro-box-vidro": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/banheiro-cuba-apoio": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/banheiro-suite-cinza": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/cabecalho-ferramentas": {
+  "widths": [
+   800,
+   1024,
+   1600
+  ],
+  "ratio": 1.0
+ },
+ "assets/img/evento-brooks-10-anos": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.7495
+ },
+ "assets/img/hall-painel-madeira": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/lavabo-espelho-organico": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/logo-andrade-renova": {
+  "widths": [
+   412
+  ],
+  "ratio": 0.7178,
+  "single": true
+ },
+ "assets/img/logo-emblema": {
+  "widths": [
+   96,
+   400
+  ],
+  "ratio": 1.0,
+  "single": true
+ },
+ "assets/img/obras/cozinha-betania-1": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 1.0
+ },
+ "assets/img/obras/cozinha-betania-2": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 1.0
+ },
+ "assets/img/obras/cozinha-betania-3": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 1.0
+ },
+ "assets/img/obras/envernizacao-portao-1": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/envernizacao-portao-2": {
+  "widths": [
+   540
+  ],
+  "ratio": 1.7763
+ },
+ "assets/img/obras/envernizacao-portao-3": {
+  "widths": [
+   540
+  ],
+  "ratio": 1.7763
+ },
+ "assets/img/obras/espaco-comercial-1": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.9359
+ },
+ "assets/img/obras/espaco-comercial-2": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.7031
+ },
+ "assets/img/obras/espaco-comercial-3": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.7087
+ },
+ "assets/img/obras/espaco-comercial-4": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.7087
+ },
+ "assets/img/obras/fachada-muro-1": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5521
+ },
+ "assets/img/obras/fachada-muro-2": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5521
+ },
+ "assets/img/obras/fachada-muro-3": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5521
+ },
+ "assets/img/obras/marcenaria-adega-1": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/marcenaria-adega-2": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/marcenaria-adega-3": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/marcenaria-adega-4": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/molduras-1": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.5634
+ },
+ "assets/img/obras/molduras-2": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/molduras-3": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/molduras-4": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.7826
+ },
+ "assets/img/obras/molduras-5": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/molduras-6": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/molduras-7": {
+  "widths": [
+   540,
+   1080
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/pintura-residencial-1": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/pintura-residencial-2": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/pintura-residencial-3": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/obras/pintura-residencial-4": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625
+ },
+ "assets/img/quarto-bebe-marcenaria": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/quarto-infantil-rosa": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/sala-jantar-integrada": {
+  "widths": [
+   800,
+   1400,
+   2400
+  ],
+  "ratio": 0.8
+ },
+ "assets/img/suite-piso-espinha": {
+  "widths": [
+   800,
+   1400
+  ],
+  "ratio": 0.8
+ },
+ "assets/video/apartamento-marcenaria": {
+  "widths": [
+   720
+  ],
+  "ratio": 0.5625,
+  "single": true
+ },
+ "assets/video/apartamento-molduras": {
+  "widths": [
+   540
+  ],
+  "ratio": 0.5625,
+  "single": true
+ },
+ "assets/video/envernizacao-portao": {
+  "widths": [
+   720
+  ],
+  "ratio": 0.5625,
+  "single": true
+ },
+ "assets/video/fachada-pintura": {
+  "widths": [
+   640
+  ],
+  "ratio": 0.5517,
+  "single": true
+ },
+ "assets/video/obra-alto-padrao": {
+  "widths": [
+   720
+  ],
+  "ratio": 0.8,
+  "single": true
+ },
+ "assets/video/obra-comercial-etapas": {
+  "widths": [
+   720
+  ],
+  "ratio": 0.5625,
+  "single": true
+ },
+ "assets/video/pintura-residencial": {
+  "widths": [
+   720
+  ],
+  "ratio": 0.5625,
+  "single": true
+ }
+}
