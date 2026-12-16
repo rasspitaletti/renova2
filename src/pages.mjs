@@ -3,7 +3,7 @@ import { site, waLink } from "./data/site.mjs";
 import { servicos } from "./data/servicos.mjs";
 import { obras, categorias } from "./data/obras.mjs";
 import { posts } from "./data/posts.mjs";
-import { page, pic, esc, icon, abs, largest, ratioOf, videoThumb } from "./layout.mjs";
+import { V, page, pic, esc, icon, abs, largest, ratioOf, videoThumb } from "./layout.mjs";
 
 const obraBy = Object.fromEntries(obras.map((o) => [o.slug, o]));
 const svcBy = Object.fromEntries(servicos.map((s) => [s.slug, s]));
@@ -586,7 +586,7 @@ export function contato() {
       path: "/contato/",
     },
     body,
-    scripts: `<script src="/assets/js/forms.js" defer></script>`,
+    scripts: `<script src="/assets/js/forms.js?v=${V}" defer></script>`,
   });
 }
 
@@ -685,7 +685,7 @@ export function orcamento() {
       path: "/orcamento/",
     },
     body,
-    scripts: `<script src="/assets/js/forms.js" defer></script>`,
+    scripts: `<script src="/assets/js/forms.js?v=${V}" defer></script>`,
   });
 }
 

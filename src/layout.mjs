@@ -5,6 +5,9 @@ import { servicos } from "./data/servicos.mjs";
 
 const manifest = JSON.parse(readFileSync(new URL("./data/imagens.json", import.meta.url), "utf8"));
 
+/** Versão dos arquivos CSS/JS: muda a cada build e evita que o navegador use uma cópia antiga. */
+export const V = Date.now().toString(36);
+
 export const esc = (s = "") =>
   String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -79,7 +82,7 @@ export function head({ title, description, path, image = "/assets/img/og-andrade
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   ${preload}
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=${V}">
   ${lds}
 </head>`;
 }
@@ -99,6 +102,7 @@ export function header(current) {
           ${links}
       </nav>
       <div class="nav__actions">
+        <a class="icon-link" href="${waLink()}" target="_blank" rel="noopener" aria-label="WhatsApp da ${site.name} (abre em nova aba)">${icon("whatsapp")}</a>
         <a class="icon-link" href="${site.instagram}" target="_blank" rel="noopener" aria-label="Instagram da ${site.name} (abre em nova aba)">${icon("instagram")}</a>
         <a class="btn btn--gold btn--small nav__cta" href="/orcamento/">Solicitar orçamento</a>
         <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu-mobile" data-menu-toggle>
@@ -147,7 +151,6 @@ export function footer() {
     </div>
   </footer>
 
-  <a class="wa-float" href="${waLink()}" target="_blank" rel="noopener" aria-label="Conversar no WhatsApp (abre em nova aba)">${icon("whatsapp")}</a>
 
   <dialog class="vmodal" data-video-dialog aria-label="Vídeo da obra">
     <div class="vmodal__frame" data-video-stage></div>
@@ -165,8 +168,8 @@ export function page({ current, headOpts, body, scripts = "" }) {
 ${body}
   </main>
   ${footer()}
-  <script src="/assets/js/config.js"></script>
-  <script src="/assets/js/main.js" defer></script>
+  <script src="/assets/js/config.js?v=${V}"></script>
+  <script src="/assets/js/main.js?v=${V}" defer></script>
   ${scripts}
 </body>
 </html>
